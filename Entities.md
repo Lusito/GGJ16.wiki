@@ -1,0 +1,18 @@
+- Floß
+  - Zutaten: Holz, Seil
+- Feuer
+  - Kohle, Phosphor
+- Bombe
+  - Kohle, Phosphor
+- Monster (beschwört)
+  - Nebelmonster
+    - Manaflasche, Wasser, Feuer
+  - Giftmonster
+    - Manaflasche, giftige Pflanze/Pilz
+  - Feuermonster
+    - Manaflasche, Feuer
+- Brücke
+  - Holz, Seil
+- Hometeleport
+- (Teleport zu Steinen)
+- Gegner
