@@ -1,0 +1,8 @@
+- Gegner (kleine Drachen)
+  - Gift-Elementar
+- Eis
+  - Feuerball
+- Steine
+  - Bombe
+- Bäume
+  - Feuerball
