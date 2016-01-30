@@ -1,3 +1,10 @@
+- Holz
+- Seil
+- Kohle
+- Phosphor
+- Manaflasche
+- giftige Pflanze/Pilz
+- Feuer
 - Floß
   - Zutaten: Holz, Seil
 - Feuer
