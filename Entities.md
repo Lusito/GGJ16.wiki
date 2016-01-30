@@ -23,5 +23,4 @@
 - Brücke
   - Holz, Seil
 - Hometeleport
-- (Teleport zu Steinen)
 - Gegner
